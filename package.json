@@ -1,8 +1,10 @@
 {
-  "name": "enag-calendrier-avent",
-  "private": true,
+ "name": "enag-calendrier-avent",
   "version": "1.0.0",
-  "type": "module",
+  "dependencies": {
+    "package-a": "^1.0.0",
+    "package-b": "^2.0.0"
+  },
   "scripts": {
     "dev": "vite",
     "build": "vite build",
@@ -15,9 +17,5 @@
   "devDependencies": {
     "@vitejs/plugin-react": "^4.3.4",
     "vite": "^5.4.11"
-  },
-  "scripts": {
-  "dev": "vite",
-  "build": "vite build",
-  "preview": "vite preview"
+  }
 }
