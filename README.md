@@ -20,3 +20,4 @@ Déposez le dossier `dist/` sur Netlify, Vercel ou GitHub Pages pour obtenir le 
 - Mots et messages : `src/data.js`
 - Titre et nom de l'entreprise : `src/App.jsx`
 - Couleurs et modèles de cartes : `src/calendar.css`
+- Logo ENAG : `public/logo-enag.jpg`

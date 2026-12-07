@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import "./calendar.css";
 
-const LIGHT_COLORS = ["#ff3b3b", "#ffd23f", "#2ecc71", "#3aa0ff", "#ffffff"];
+const LIGHT_COLORS = ["#174b8d", "#3478d4", "#76adf5", "#c5e0ff", "#ffffff"];
 
 // Jour du calendrier débloqué aujourd'hui (0 = avant décembre, 31 = après)
 function getToday(year) {
@@ -67,6 +67,9 @@ export default function Calendar({
         ))}
       </div>
       <main>
+        <div className="brand-mark">
+          <img src="/logo-enag.jpg" alt="ENAG — Empower Next African Generation" />
+        </div>
         <h1>{title}</h1>
         <p className="sub">{subtitle}</p>
 
